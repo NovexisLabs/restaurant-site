@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guest Reviews | SOLACE</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">SOLACE<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation"
+      aria-expanded="false">☰</button>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservations.html">Reservations</a>
+      <a href="reviews.html" class="active">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="reservations.html" class="header-button">Book a Table</a>
+  </header>
+
+  <main class="reviews-page">
+
+    <section class="reviews-heading">
+      <p class="eyebrow">GUEST EXPERIENCES</p>
+      <h1>Words That <span>Stay With Us.</span></h1>
+      <p>Discover what makes a dining experience at SOLACE special.</p>
+    </section>
+
+    <!-- EXISTING SAMPLE REVIEWS -->
+    <section class="reviews-grid">
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-quote">
+          "An absolutely wonderful dining experience.
+          The atmosphere was beautiful and the food was exceptional."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar">J</div>
+          <div>
+            <h3>Jordan M.</h3>
+            <span>Sample review</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-quote">
+          "Everything felt carefully thought out.
+          From the presentation to the service, it was a lovely evening."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar">A</div>
+          <div>
+            <h3>Alex R.</h3>
+            <span>Sample review</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-quote">
+          "A beautiful setting for a special occasion.
+          Definitely the kind of place you want to visit again."
+        </p>
+        <div class="review-author">
+          <div class="review-avatar">S</div>
+          <div>
+            <h3>Sarah L.</h3>
+            <span>Sample review</span>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- WRITE A REVIEW -->
+    <section class="write-review">
+
+      <div class="write-review-heading">
+        <p class="eyebrow">SHARE YOUR EXPERIENCE</p>
+        <h2>Write a <span>Review.</span></h2>
+        <p>We would love to hear about your SOLACE experience.</p>
+      </div>
+
+      <form id="review-form">
+
+        <div class="form-group">
+          <label for="review-name">Your Name</label>
+          <input
+            type="text"
+            id="review-name"
+            placeholder="Enter your name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label>Your Rating</label>
+
+          <div class="review-rating">
+            <label>
+              <input type="radio" name="rating" value="1" required>
+              <span>★</span>
+            </label>
+
+            <label>
+              <input type="radio" name="rating" value="2">
+              <span>★</span>
+            </label>
+
+            <label>
+              <input type="radio" name="rating" value="3">
+              <span>★</span>
+            </label>
+
+            <label>
+              <input type="radio" name="rating" value="4">
+              <span>★</span>
+            </label>
+
+            <label>
+              <input type="radio" name="rating" value="5">
+              <span>★</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="review-text">Your Review</label>
+          <textarea
+            id="review-text"
+            rows="5"
+            placeholder="Tell us about your experience..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="review-photo">Add a Photo (Optional)</label>
+          <input
+            type="file"
+            id="review-photo"
+            accept="image/*"
+          >
+          <div id="review-photo-preview"></div>
+        </div>
+
+        <button type="submit" class="button button-gold">
+          Submit Review
+        </button>
+
+        <p class="review-form-note">
+          This is a demonstration. Reviews and photos are not saved or published.
+        </p>
+
+        <p id="review-message" role="status"></p>
+
+      </form>
+
+    </section>
+
+    <section class="reviews-cta">
+      <p class="eyebrow">YOUR EXPERIENCE AWAITS</p>
+      <h2>Create Your Own <span>SOLACE Moment.</span></h2>
+      <a href="reservations.html" class="button button-gold">
+        Reserve a Table
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="logo">SOLACE<span>.</span></a>
+    <p>Exceptional dining. Unforgettable moments.</p>
+    <p class="copyright">© 2026 SOLACE. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
